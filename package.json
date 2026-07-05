@@ -1,0 +1,23 @@
+{
+  "name": "cognee-dev-store",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hackathon MVP for incident-aware developer memory graphs powered by Cognee.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "analyze": "node scripts/analyze-demo-code.mjs demo-code",
+    "cognee:seed": "node scripts/cognee-devstore.mjs seed-demo",
+    "cognee:diagnose": "node scripts/cognee-devstore.mjs diagnose",
+    "cognee:recall": "node scripts/cognee-devstore.mjs recall"
+  },
+  "keywords": [
+    "cognee",
+    "memory-graph",
+    "developer-tools",
+    "incident-response",
+    "hackathon"
+  ],
+  "license": "MIT"
+}
